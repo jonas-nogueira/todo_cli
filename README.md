@@ -1,0 +1,1 @@
+#Aplicação para estudo de conceitos basicos da linguagem rust
